@@ -1,0 +1,15 @@
+node_modules/
+target/
+dist/
+gen/
+*.log
+*.key
+*.pem
+*.pfx
+.env*
+*.exe
+*.sig
+*.zip
+.DS_Store
+/catalog.json
+/signed.json

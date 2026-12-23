@@ -1,0 +1,14 @@
+{
+  "name": "truite-catalog",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "semver": "^7.7.3"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "resolve": "node build.mjs"
+  }
+}

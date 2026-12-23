@@ -1,0 +1,340 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TRUITE catalog v1",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "announcements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          },
+          "body": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 3000
+          },
+          "date": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 40
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "title",
+          "body",
+          "date"
+        ]
+      },
+      "maxItems": 30
+    },
+    "links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60
+          },
+          "description": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 180
+          },
+          "url": {
+            "type": "string",
+            "minLength": 9,
+            "maxLength": 1900,
+            "pattern": "^https://[^\\s]+$"
+          },
+          "hidden": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "description",
+          "url"
+        ]
+      },
+      "maxItems": 30
+    },
+    "catalogVersion": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "updatedAt": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 50
+    },
+    "applications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64,
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "type": {
+            "enum": [
+              "game",
+              "software"
+            ]
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 6000
+          },
+          "repository": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 145,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9-]{0,38}/[A-Za-z0-9_.-]+$"
+          },
+          "icon": {
+            "type": "string",
+            "minLength": 9,
+            "maxLength": 1900,
+            "pattern": "^https://[^\\s]+$"
+          },
+          "visible": {
+            "type": "boolean"
+          },
+          "featured": {
+            "type": "boolean"
+          },
+          "installType": {
+            "enum": [
+              "portable-zip",
+              "portable-exe",
+              "exe",
+              "msi"
+            ]
+          },
+          "entryPoint": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 220
+          },
+          "architecture": {
+            "enum": [
+              "x64",
+              "x86",
+              "any"
+            ]
+          },
+          "channel": {
+            "enum": [
+              "stable",
+              "beta"
+            ]
+          },
+          "assetPattern": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 170,
+            "pattern": "^[A-Za-z0-9_.+*-]+$"
+          },
+          "requirements": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 500
+          },
+          "hideRepo": {
+            "type": "boolean"
+          },
+          "status": {
+            "enum": [
+              "published",
+              "hidden",
+              "archived",
+              "draft",
+              "unavailable"
+            ]
+          },
+          "short": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 160
+          },
+          "author": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 80
+          },
+          "category": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 60
+          },
+          "website": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 9,
+                "maxLength": 1900,
+                "pattern": "^https://[^\\s]+$"
+              },
+              {
+                "const": ""
+              }
+            ]
+          },
+          "screenshots": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 9,
+              "maxLength": 1900,
+              "pattern": "^https://[^\\s]+$"
+            },
+            "maxItems": 6
+          },
+          "latestRelease": {
+            "type": "object",
+            "properties": {
+              "version": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 150
+              },
+              "tag": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 150
+              },
+              "publishedAt": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 50
+              },
+              "changelog": {
+                "type": "string",
+                "minLength": 0,
+                "maxLength": 30000
+              },
+              "filename": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 180
+              },
+              "size": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 2147483647
+              },
+              "url": {
+                "type": "string",
+                "minLength": 9,
+                "maxLength": 1900,
+                "pattern": "^https://[^\\s]+$"
+              },
+              "sha256": {
+                "type": "string",
+                "minLength": 64,
+                "maxLength": 64,
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "version",
+              "tag",
+              "publishedAt",
+              "changelog",
+              "filename",
+              "size",
+              "url",
+              "sha256"
+            ]
+          },
+          "history": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "version": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 150
+                },
+                "tag": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 150
+                },
+                "publishedAt": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 50
+                },
+                "changelog": {
+                  "type": "string",
+                  "minLength": 0,
+                  "maxLength": 30000
+                }
+              },
+              "additionalProperties": false,
+              "required": [
+                "version",
+                "tag",
+                "publishedAt",
+                "changelog"
+              ]
+            },
+            "maxItems": 8
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "type",
+          "description",
+          "repository",
+          "icon",
+          "visible",
+          "featured",
+          "installType",
+          "entryPoint",
+          "architecture",
+          "channel",
+          "assetPattern",
+          "latestRelease",
+          "history"
+        ]
+      },
+      "maxItems": 300
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "announcements",
+    "links",
+    "catalogVersion",
+    "updatedAt",
+    "applications"
+  ]
+}

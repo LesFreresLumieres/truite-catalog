@@ -1,0 +1,43 @@
+name: Catalogue signé
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['source.json', 'build.mjs', 'resolve.mjs', '*.schema.json', '.github/workflows/catalog.yml']
+  schedule:
+    - cron: '17 */6 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: catalogue-main
+  cancel-in-progress: false
+jobs:
+  sign:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: catalogue
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm test
+      - name: Générer et signer les métadonnées publiques
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CATALOG_PRIVATE_KEY: ${{ secrets.CATALOG_PRIVATE_KEY }}
+          CATALOG_PUBLIC_KEY: ${{ vars.CATALOG_PUBLIC_KEY }}
+        run: node build.mjs
+      - name: Enregistrer seulement si le catalogue a changé
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f catalog.json signed.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Actualiser le catalogue signé"
+            git push origin HEAD:main
+          fi
