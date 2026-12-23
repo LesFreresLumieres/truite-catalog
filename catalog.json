@@ -24,20 +24,27 @@
       "visible": true,
       "website": "",
       "latestRelease": {
-        "tag": "v1.0.0",
-        "version": "1.0.0",
-        "publishedAt": "2026-12-23T09:35:21Z",
-        "changelog": "Première version officielle du Lecteur Multimédia sur TRUITE Launcher.\n\nBasée sur la version de développement 2.4.",
-        "filename": "LecteurMultimedia-V2.4.zip",
+        "tag": "v1.0.1",
+        "version": "1.0.1",
+        "publishedAt": "2026-12-23T09:50:06Z",
+        "changelog": "Test du système de mise à jour automatique.",
+        "filename": "LecteurMultimedia-V2.4.1.zip",
         "size": 62032,
-        "url": "https://github.com/LesFreresLumieres/truite-player/releases/download/v1.0.0/LecteurMultimedia-V2.4.zip",
+        "url": "https://github.com/LesFreresLumieres/truite-player/releases/download/v1.0.1/LecteurMultimedia-V2.4.1.zip",
         "sha256": "24e7cdc859af57652e701d6e861b70fc4be3f856a5b82d9635ef093718192582"
       },
-      "history": []
+      "history": [
+        {
+          "tag": "v1.0.0",
+          "version": "1.0.0",
+          "publishedAt": "2026-12-23T09:35:21Z",
+          "changelog": "Première version officielle du Lecteur Multimédia sur TRUITE Launcher.\n\nBasée sur la version de développement 2.4."
+        }
+      ]
     }
   ],
   "links": [],
   "schemaVersion": 1,
-  "catalogVersion": 3,
-  "updatedAt": "2026-12-23T09:35:38.557Z"
+  "catalogVersion": 4,
+  "updatedAt": "2026-12-23T09:50:23.406Z"
 }
