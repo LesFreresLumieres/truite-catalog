@@ -1,6 +1,30 @@
 {
-  "schemaVersion": 1,
   "announcements": [],
+  "applications": [
+    {
+      "architecture": "x64",
+      "assetPattern": "LecteurMultimedia-V*.zip",
+      "author": "TRUITE",
+      "category": "Multimédia",
+      "channel": "stable",
+      "description": "\"Lecteur Multimédia\" est un logiciel de lecture vidéo pour Windows, doté d'une interface moderne, épurée et intuitive. Profitez de vos vidéos MP4 avec des thèmes personnalisables, des effets de transparence et des commandes de lecture accessibles. Simple et portable, il ne nécessite pas d'installation classique. Il a été créer pour amener de la simplicité et tourne sous des ordinateurs très peu puissant, en consommant une quantité de ressources moindre.",
+      "entryPoint": "LecteurMultimedia-V2.4.exe",
+      "featured": false,
+      "hideRepo": false,
+      "icon": "https://raw.githubusercontent.com/LesFreresLumieres/truite-catalog/main/images/f2319b0b405d7f93ea102fab0ca65cf0614a2641a2306e65649a95326db2d177.png",
+      "id": "truite-player",
+      "installType": "portable-zip",
+      "name": "Lecteur Multimédia",
+      "repository": "LesFreresLumieres/truite-player",
+      "requirements": "",
+      "screenshots": [],
+      "short": "Un lecteur vidéo moderne, simple et performant.",
+      "status": "draft",
+      "type": "software",
+      "visible": false,
+      "website": ""
+    }
+  ],
   "links": [],
-  "applications": []
+  "schemaVersion": 1
 }
