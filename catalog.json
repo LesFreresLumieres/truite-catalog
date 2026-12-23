@@ -1,8 +1,8 @@
 {
-  "schemaVersion": 1,
   "announcements": [],
-  "links": [],
   "applications": [],
-  "catalogVersion": 1,
-  "updatedAt": "2026-12-23T08:54:41.902Z"
+  "links": [],
+  "schemaVersion": 1,
+  "catalogVersion": 2,
+  "updatedAt": "2026-12-23T09:31:49.622Z"
 }
