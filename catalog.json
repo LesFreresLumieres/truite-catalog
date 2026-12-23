@@ -1,8 +1,43 @@
 {
   "announcements": [],
-  "applications": [],
+  "applications": [
+    {
+      "architecture": "x64",
+      "assetPattern": "LecteurMultimedia-V*.zip",
+      "author": "TRUITE",
+      "category": "Multimédia",
+      "channel": "stable",
+      "description": "\"Lecteur Multimédia\" est un logiciel de lecture vidéo pour Windows, doté d'une interface moderne, épurée et intuitive. Profitez de vos vidéos MP4 avec des thèmes personnalisables, des effets de transparence et des commandes de lecture accessibles. Simple et portable, il ne nécessite pas d'installation classique. Il a été créer pour amener de la simplicité et tourne sous des ordinateurs très peu puissant, en consommant une quantité de ressources moindre.",
+      "entryPoint": "LecteurMultimedia-V2.4.exe",
+      "featured": false,
+      "hideRepo": false,
+      "icon": "https://raw.githubusercontent.com/LesFreresLumieres/truite-catalog/main/images/f2319b0b405d7f93ea102fab0ca65cf0614a2641a2306e65649a95326db2d177.png",
+      "id": "truite-player",
+      "installType": "portable-zip",
+      "name": "Lecteur Multimédia",
+      "repository": "LesFreresLumieres/truite-player",
+      "requirements": "",
+      "screenshots": [],
+      "short": "Un lecteur vidéo moderne, simple et performant.",
+      "status": "published",
+      "type": "software",
+      "visible": true,
+      "website": "",
+      "latestRelease": {
+        "tag": "v1.0.0",
+        "version": "1.0.0",
+        "publishedAt": "2026-12-23T09:35:21Z",
+        "changelog": "Première version officielle du Lecteur Multimédia sur TRUITE Launcher.\n\nBasée sur la version de développement 2.4.",
+        "filename": "LecteurMultimedia-V2.4.zip",
+        "size": 62032,
+        "url": "https://github.com/LesFreresLumieres/truite-player/releases/download/v1.0.0/LecteurMultimedia-V2.4.zip",
+        "sha256": "24e7cdc859af57652e701d6e861b70fc4be3f856a5b82d9635ef093718192582"
+      },
+      "history": []
+    }
+  ],
   "links": [],
   "schemaVersion": 1,
-  "catalogVersion": 2,
-  "updatedAt": "2026-12-23T09:31:49.622Z"
+  "catalogVersion": 3,
+  "updatedAt": "2026-12-23T09:35:38.557Z"
 }
