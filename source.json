@@ -29,7 +29,7 @@
       "assetPattern": "TRUITE-Windows.exe",
       "author": "TRUITE",
       "category": "Bureautique",
-      "channel": "stable",
+      "channel": "beta",
       "description": "Open Writer est un logiciel de traitement de texte moderne, intuitif et léger. Créez et personnalisez vos documents grâce à une interface élégante, des animations fluides, de nombreuses polices et des outils de mise en forme accessibles.",
       "entryPoint": "",
       "featured": false,
