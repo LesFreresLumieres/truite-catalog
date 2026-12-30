@@ -23,6 +23,25 @@
       "type": "software",
       "visible": true,
       "website": ""
+    },
+    {
+      "architecture": "x64",
+      "assetPattern": "TRUITE-Windows.exe",
+      "author": "TRUITE",
+      "category": "Bureautique",
+      "channel": "stable",
+      "description": "Open Writer est un logiciel de traitement de texte moderne, intuitif et léger. Créez et personnalisez vos documents grâce à une interface élégante, des animations fluides, de nombreuses polices et des outils de mise en forme accessibles.",
+      "entryPoint": "",
+      "featured": false,
+      "icon": "https://raw.githubusercontent.com/LesFreresLumieres/truite-catalog/main/images/4ec1c55cb427021ce4f7e36fd52589f091f2bd9cf2bb4515aba4167cd517b220.png",
+      "id": "open-writer",
+      "installType": "portable-exe",
+      "name": "Open Writer",
+      "repository": "LesFreresLumieres/open-writer",
+      "requirements": "",
+      "status": "published",
+      "type": "software",
+      "visible": true
     }
   ],
   "links": [],
