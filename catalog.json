@@ -41,10 +41,40 @@
           "changelog": "Première version officielle du Lecteur Multimédia sur TRUITE Launcher.\n\nBasée sur la version de développement 2.4."
         }
       ]
+    },
+    {
+      "architecture": "x64",
+      "assetPattern": "TRUITE-Windows.exe",
+      "author": "TRUITE",
+      "category": "Bureautique",
+      "channel": "stable",
+      "description": "Open Writer est un logiciel de traitement de texte moderne, intuitif et léger. Créez et personnalisez vos documents grâce à une interface élégante, des animations fluides, de nombreuses polices et des outils de mise en forme accessibles.",
+      "entryPoint": "",
+      "featured": false,
+      "icon": "https://raw.githubusercontent.com/LesFreresLumieres/truite-catalog/main/images/4ec1c55cb427021ce4f7e36fd52589f091f2bd9cf2bb4515aba4167cd517b220.png",
+      "id": "open-writer",
+      "installType": "portable-exe",
+      "name": "Open Writer",
+      "repository": "LesFreresLumieres/open-writer",
+      "requirements": "",
+      "status": "published",
+      "type": "software",
+      "visible": true,
+      "latestRelease": {
+        "tag": "v0.2.2",
+        "version": "0.2.2",
+        "publishedAt": "2026-12-30T15:53:26Z",
+        "changelog": "Première publication officielle d'Open Writer sur TRUITE Launcher. Logiciel de traitement de texte moderne avec mise en forme du texte, gestion des pages, personnalisation des polices et interface animée. \n\nAttention encore en version Alpha. Il est en plein développement.",
+        "filename": "TRUITE-Windows.exe",
+        "size": 14473728,
+        "url": "https://github.com/LesFreresLumieres/open-writer/releases/download/v0.2.2/TRUITE-Windows.exe",
+        "sha256": "0568b90baee6e99d248ccd10b151308efb2f63cdcc4e4237b6c6a546a075b8bb"
+      },
+      "history": []
     }
   ],
   "links": [],
   "schemaVersion": 1,
-  "catalogVersion": 4,
-  "updatedAt": "2026-12-23T09:50:23.406Z"
+  "catalogVersion": 5,
+  "updatedAt": "2026-12-30T15:53:42.932Z"
 }
