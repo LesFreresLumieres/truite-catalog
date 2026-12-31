@@ -61,16 +61,22 @@
       "type": "software",
       "visible": true,
       "latestRelease": {
-        "tag": "v0.2.3",
-        "version": "0.2.3",
-        "publishedAt": "2026-12-30T21:12:36Z",
-        "changelog": "[TRUITE:Alpha]\n\n- Mise à niveau des animations\n- Ajout d'une ombre sous la feuille\n- Refonte du menu de couleur du texte\n- Correction d'un effet de scintillement\n- couleurs de surlignages plus vives.",
+        "tag": "v0.2.4",
+        "version": "0.2.4",
+        "publishedAt": "2026-12-31T09:39:12Z",
+        "changelog": "[TRUITE:Alpha]\n\n- Insertion de tableaux & formes\n- Correction d'un bug d'affichage\n- durée animation de rétraction des menus raccourcie de 17%\n- Ajout Roue chromatique pour plus de choix de couleurs.",
         "filename": "TRUITE-Windows.exe",
-        "size": 14446592,
-        "url": "https://github.com/LesFreresLumieres/open-writer/releases/download/v0.2.3/TRUITE-Windows.exe",
-        "sha256": "94524a8154c308084b0f44e6ab3cf99b3b8bb39f30dffd11f0ddb8ba219ad9c4"
+        "size": 14728192,
+        "url": "https://github.com/LesFreresLumieres/open-writer/releases/download/v0.2.4/TRUITE-Windows.exe",
+        "sha256": "c222be8953b19b738ee1900d0462984a56ca99bfbdb4fd31032124fb128fa1fa"
       },
       "history": [
+        {
+          "tag": "v0.2.3",
+          "version": "0.2.3",
+          "publishedAt": "2026-12-30T21:12:36Z",
+          "changelog": "[TRUITE:Alpha]\n\n- Mise à niveau des animations\n- Ajout d'une ombre sous la feuille\n- Refonte du menu de couleur du texte\n- Correction d'un effet de scintillement\n- couleurs de surlignages plus vives."
+        },
         {
           "tag": "v0.2.2",
           "version": "0.2.2",
@@ -82,6 +88,6 @@
   ],
   "links": [],
   "schemaVersion": 1,
-  "catalogVersion": 6,
-  "updatedAt": "2026-12-30T21:12:58.157Z"
+  "catalogVersion": 7,
+  "updatedAt": "2026-12-31T09:39:47.806Z"
 }
