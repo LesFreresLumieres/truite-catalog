@@ -8,7 +8,7 @@
       "category": "Multimédia",
       "channel": "stable",
       "description": "\"Lecteur Multimédia\" est un logiciel de lecture vidéo pour Windows, doté d'une interface moderne, épurée et intuitive. Profitez de vos vidéos MP4 avec des thèmes personnalisables, des effets de transparence et des commandes de lecture accessibles. Simple et portable, il ne nécessite pas d'installation classique. Il a été créer pour amener de la simplicité et tourne sous des ordinateurs très peu puissant, en consommant une quantité de ressources moindre.",
-      "entryPoint": "LecteurMultimedia-V2.4.exe",
+      "entryPoint": "LecteurMultimedia-Simple-V2.5.exe",
       "featured": false,
       "hideRepo": false,
       "icon": "https://raw.githubusercontent.com/LesFreresLumieres/truite-catalog/main/images/f2319b0b405d7f93ea102fab0ca65cf0614a2641a2306e65649a95326db2d177.png",
@@ -24,16 +24,22 @@
       "visible": true,
       "website": "",
       "latestRelease": {
-        "tag": "v1.0.1",
-        "version": "1.0.1",
-        "publishedAt": "2026-12-23T09:50:06Z",
-        "changelog": "Test du système de mise à jour automatique.",
-        "filename": "LecteurMultimedia-V2.4.1.zip",
-        "size": 62032,
-        "url": "https://github.com/LesFreresLumieres/truite-player/releases/download/v1.0.1/LecteurMultimedia-V2.4.1.zip",
-        "sha256": "24e7cdc859af57652e701d6e861b70fc4be3f856a5b82d9635ef093718192582"
+        "tag": "v1.1.0",
+        "version": "1.1.0",
+        "publishedAt": "2027-01-01T19:28:41Z",
+        "changelog": "- Support du MOV, AVI et WebM",
+        "filename": "LecteurMultimedia-V1.1.0.zip",
+        "size": 64269,
+        "url": "https://github.com/LesFreresLumieres/truite-player/releases/download/v1.1.0/LecteurMultimedia-V1.1.0.zip",
+        "sha256": "46d2f82958831c64f11e6bbbb0533ec7e801d29b59c686b0b9c0cd18334d4957"
       },
       "history": [
+        {
+          "tag": "v1.0.1",
+          "version": "1.0.1",
+          "publishedAt": "2026-12-23T09:50:06Z",
+          "changelog": "Test du système de mise à jour automatique."
+        },
         {
           "tag": "v1.0.0",
           "version": "1.0.0",
@@ -88,6 +94,6 @@
   ],
   "links": [],
   "schemaVersion": 1,
-  "catalogVersion": 7,
-  "updatedAt": "2026-12-31T09:39:47.806Z"
+  "catalogVersion": 8,
+  "updatedAt": "2027-01-01T19:28:54.321Z"
 }
