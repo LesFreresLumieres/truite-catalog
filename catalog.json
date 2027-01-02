@@ -67,16 +67,22 @@
       "type": "software",
       "visible": true,
       "latestRelease": {
-        "tag": "v0.2.4",
-        "version": "0.2.4",
-        "publishedAt": "2026-12-31T09:39:12Z",
-        "changelog": "[TRUITE:Alpha]\n\n- Insertion de tableaux & formes\n- Correction d'un bug d'affichage\n- durée animation de rétraction des menus raccourcie de 17%\n- Ajout Roue chromatique pour plus de choix de couleurs.",
+        "tag": "v0.2.6",
+        "version": "0.2.6",
+        "publishedAt": "2027-01-02T12:51:00Z",
+        "changelog": "[TRUITE:Alpha]\n\n- Nouveaux styles de puces\n- Menu Accueil\n- Menu Fichiers\n- Fond à  apparence orangée\n- Arrivée du Logo\n- Système de redimensionnement d'image corrigé",
         "filename": "TRUITE-Windows.exe",
-        "size": 14728192,
-        "url": "https://github.com/LesFreresLumieres/open-writer/releases/download/v0.2.4/TRUITE-Windows.exe",
-        "sha256": "c222be8953b19b738ee1900d0462984a56ca99bfbdb4fd31032124fb128fa1fa"
+        "size": 15257088,
+        "url": "https://github.com/LesFreresLumieres/open-writer/releases/download/v0.2.6/TRUITE-Windows.exe",
+        "sha256": "64a8be70b469d192f9d6a6bf3d0d730ade71c6319a4caae1f017f0d1f9d9e6a5"
       },
       "history": [
+        {
+          "tag": "v0.2.4",
+          "version": "0.2.4",
+          "publishedAt": "2026-12-31T09:39:12Z",
+          "changelog": "[TRUITE:Alpha]\n\n- Insertion de tableaux & formes\n- Correction d'un bug d'affichage\n- durée animation de rétraction des menus raccourcie de 17%\n- Ajout Roue chromatique pour plus de choix de couleurs."
+        },
         {
           "tag": "v0.2.3",
           "version": "0.2.3",
@@ -94,6 +100,6 @@
   ],
   "links": [],
   "schemaVersion": 1,
-  "catalogVersion": 8,
-  "updatedAt": "2027-01-01T19:28:54.321Z"
+  "catalogVersion": 9,
+  "updatedAt": "2027-01-02T12:51:17.073Z"
 }
